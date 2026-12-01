@@ -1,0 +1,12 @@
+supplier_id,supplier_name,item,unit,unit_price,quality_score,delivery_days,reliability,moq
+S001,FreshFarm Traders,rice,kg,55,5,2,4.8,25
+S002,GreenBasket Wholesale,rice,kg,52,4,5,4.1,20
+S003,DailyNeeds Suppliers,rice,kg,57,5,1,4.7,10
+S007,Harvest Hub,rice,kg,54,4,3,4.5,15
+S004,FreshFarm Traders,tomato,kg,28,5,1,4.8,10
+S005,MarketLink Wholesale,tomato,kg,24,3,3,3.9,20
+S008,GreenBasket Wholesale,tomato,kg,26,4,2,4.3,15
+S009,DailyNeeds Suppliers,tomato,kg,30,5,1,4.7,5
+S006,DailyNeeds Suppliers,cooking oil,litre,125,4,2,4.7,5
+S010,GoldenDrop Distributors,cooking oil,litre,119,4,4,4.2,10
+S011,FreshFarm Traders,cooking oil,litre,128,5,1,4.8,5
