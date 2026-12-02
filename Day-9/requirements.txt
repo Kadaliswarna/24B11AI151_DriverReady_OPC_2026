@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-groq
+langgraph
+python-dotenv
+pydantic
+typing-extensions
+python-telegram-bot>=22,<23
+gspread
+pytest

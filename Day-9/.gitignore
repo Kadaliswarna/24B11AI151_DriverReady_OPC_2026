@@ -1,0 +1,9 @@
+.env
+credentials.json
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+team.log
+data/purchase_orders.csv
+.pytest_cache/
